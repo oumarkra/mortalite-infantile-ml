@@ -1,0 +1,63 @@
+{
+  "lignes": 1654,
+  "pays": 170,
+  "periode": [
+    2000,
+    2009
+  ],
+  "modeles": {
+    "Référence : revenu seul": {
+      "erreur_moyenne": 19.5,
+      "intervalle_95": [
+        16.0,
+        23.3
+      ],
+      "r2": 0.602
+    },
+    "Régression linéaire (Ridge)": {
+      "erreur_moyenne": 16.4,
+      "intervalle_95": [
+        13.3,
+        20.2
+      ],
+      "r2": 0.677
+    },
+    "Forêt aléatoire": {
+      "erreur_moyenne": 13.8,
+      "intervalle_95": [
+        11.5,
+        16.3
+      ],
+      "r2": 0.803
+    },
+    "Gradient boosting": {
+      "erreur_moyenne": 14.6,
+      "intervalle_95": [
+        12.1,
+        17.2
+      ],
+      "r2": 0.778
+    }
+  },
+  "meilleur": "Forêt aléatoire",
+  "importances": {
+    "acces_assainissement_pct": 9.05,
+    "acces_eau_pct": 6.68,
+    "depenses_sante_publiques": 3.0,
+    "annees_ecole_femmes": 1.56,
+    "revenu_par_personne": 1.36,
+    "population_urbaine_pct": 0.05
+  },
+  "ecart_moyen_afrique_subsaharienne": 12.9,
+  "cote_d_ivoire": [
+    {
+      "code": "civ",
+      "pays": "Cote d'Ivoire",
+      "region": "sub_saharan_africa",
+      "mortalite_moins_5_ans": 127.3,
+      "predite": 98.1,
+      "ecart": 29.2,
+      "ecart_relatif_pct": 29.8
+    }
+  ]
+}

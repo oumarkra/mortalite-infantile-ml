@@ -1,0 +1,171 @@
+code,pays,region,mortalite_moins_5_ans,predite,ecart,ecart_relatif_pct
+sgp,Singapore,east_asia_pacific,3.3,12.6,-9.3,-74.0
+cub,Cuba,america,7.6,23.8,-16.2,-68.2
+slb,Solomon Islands,east_asia_pacific,29.6,70.8,-41.3,-58.3
+lka,Sri Lanka,south_asia,16.0,32.5,-16.5,-50.6
+bih,Bosnia and Herzegovina,europe_central_asia,8.1,16.4,-8.2,-50.3
+cpv,Cape Verde,sub_saharan_africa,30.8,59.3,-28.5,-48.0
+lux,Luxembourg,europe_central_asia,3.9,7.3,-3.4,-46.9
+eri,Eritrea,sub_saharan_africa,75.0,141.2,-66.2,-46.9
+pan,Panama,america,22.9,42.5,-19.5,-46.0
+yem,Yemen,middle_east_north_africa,77.8,142.1,-64.4,-45.3
+irl,Ireland,europe_central_asia,5.9,10.5,-4.6,-44.1
+syr,Syria,middle_east_north_africa,21.0,36.4,-15.4,-42.3
+srb,Serbia,europe_central_asia,10.3,17.7,-7.4,-41.6
+mys,Malaysia,east_asia_pacific,8.9,15.1,-6.2,-41.3
+mng,Mongolia,east_asia_pacific,47.8,76.4,-28.6,-37.4
+eth,Ethiopia,sub_saharan_africa,118.7,188.7,-70.0,-37.1
+cyp,Cyprus,europe_central_asia,5.3,8.1,-2.9,-35.2
+jpn,Japan,east_asia_pacific,4.0,5.9,-2.0,-32.9
+swe,Sweden,europe_central_asia,3.7,5.6,-1.8,-32.7
+lbn,Lebanon,middle_east_north_africa,16.7,24.7,-8.0,-32.4
+mda,Moldova,europe_central_asia,24.0,35.5,-11.5,-32.4
+mar,Morocco,middle_east_north_africa,44.6,66.0,-21.3,-32.3
+pol,Poland,europe_central_asia,7.3,10.6,-3.3,-31.5
+cze,Czech Republic,europe_central_asia,4.7,6.8,-2.1,-30.9
+chl,Chile,america,9.7,14.0,-4.3,-30.7
+vnm,Vietnam,east_asia_pacific,26.6,38.4,-11.8,-30.7
+afg,Afghanistan,south_asia,111.9,159.1,-47.2,-29.7
+blr,Belarus,europe_central_asia,10.0,14.0,-4.1,-29.0
+png,Papua New Guinea,east_asia_pacific,67.6,94.9,-27.3,-28.8
+mrt,Mauritania,sub_saharan_africa,80.5,112.4,-32.0,-28.4
+fin,Finland,europe_central_asia,3.9,5.3,-1.4,-26.9
+stp,Sao Tome and Principe,sub_saharan_africa,64.0,86.9,-22.9,-26.4
+npl,Nepal,south_asia,66.5,87.5,-21.0,-24.0
+hti,Haiti,america,93.7,123.0,-29.3,-23.8
+ton,Tonga,east_asia_pacific,15.5,20.2,-4.7,-23.4
+svn,Slovenia,europe_central_asia,4.6,6.0,-1.4,-23.3
+khm,Cambodia,east_asia_pacific,78.2,101.2,-23.0,-22.7
+ltu,Lithuania,europe_central_asia,9.4,12.1,-2.7,-22.6
+chn,China,east_asia_pacific,28.1,35.7,-7.6,-21.3
+esp,Spain,europe_central_asia,4.9,6.2,-1.3,-21.0
+kir,Kiribati,east_asia_pacific,62.6,77.8,-15.3,-19.6
+kor,South Korea,east_asia_pacific,5.8,7.2,-1.4,-19.2
+alb,Albania,europe_central_asia,22.1,27.4,-5.2,-19.1
+mne,Montenegro,europe_central_asia,9.3,11.4,-2.1,-18.2
+hrv,Croatia,europe_central_asia,7.3,8.9,-1.6,-17.8
+tun,Tunisia,middle_east_north_africa,24.2,29.4,-5.2,-17.7
+ecu,Ecuador,america,25.6,31.0,-5.5,-17.7
+nor,Norway,europe_central_asia,4.3,5.2,-0.9,-17.6
+prt,Portugal,europe_central_asia,5.5,6.7,-1.1,-17.2
+jam,Jamaica,america,19.7,23.4,-3.7,-16.0
+wsm,Samoa,east_asia_pacific,20.0,23.7,-3.7,-15.7
+ken,Kenya,sub_saharan_africa,79.3,93.6,-14.3,-15.3
+pry,Paraguay,america,31.0,36.4,-5.4,-14.8
+per,Peru,america,30.3,35.5,-5.2,-14.8
+vut,Vanuatu,east_asia_pacific,25.1,29.2,-4.0,-13.9
+mdg,Madagascar,sub_saharan_africa,91.1,105.1,-14.0,-13.3
+omn,Oman,middle_east_north_africa,14.0,16.2,-2.1,-13.2
+grc,Greece,europe_central_asia,5.2,5.9,-0.7,-12.0
+rou,Romania,europe_central_asia,18.4,20.9,-2.5,-11.9
+idn,Indonesia,east_asia_pacific,45.3,51.4,-6.1,-11.8
+lao,Lao,east_asia_pacific,93.1,105.5,-12.4,-11.8
+cog,"Congo, Rep.",sub_saharan_africa,95.0,105.5,-10.6,-10.0
+ukr,Ukraine,europe_central_asia,15.7,17.4,-1.7,-9.8
+bdi,Burundi,sub_saharan_africa,132.6,146.8,-14.2,-9.7
+mus,Mauritius,sub_saharan_africa,16.6,18.3,-1.7,-9.3
+com,Comoros,sub_saharan_africa,69.9,76.9,-7.0,-9.1
+geo,Georgia,europe_central_asia,27.6,30.2,-2.6,-8.7
+deu,Germany,europe_central_asia,4.9,5.4,-0.4,-8.3
+lva,Latvia,europe_central_asia,11.7,12.7,-0.9,-7.5
+tha,Thailand,east_asia_pacific,18.7,20.1,-1.4,-6.8
+mkd,North Macedonia,europe_central_asia,14.2,15.1,-0.9,-6.3
+ita,Italy,europe_central_asia,4.8,5.2,-0.3,-6.2
+tgo,Togo,sub_saharan_africa,108.0,115.1,-7.1,-6.2
+isr,Israel,middle_east_north_africa,6.0,6.4,-0.4,-6.1
+gin,Guinea,sub_saharan_africa,146.1,155.5,-9.3,-6.0
+blz,Belize,america,22.1,23.5,-1.3,-5.7
+tls,Timor-Leste,east_asia_pacific,90.3,95.6,-5.3,-5.6
+tza,Tanzania,sub_saharan_africa,103.9,108.5,-4.5,-4.2
+lca,St. Lucia,america,18.3,19.1,-0.7,-3.8
+cri,Costa Rica,america,11.9,12.4,-0.4,-3.4
+hnd,Honduras,america,32.2,33.0,-0.8,-2.3
+gha,Ghana,sub_saharan_africa,87.7,88.6,-0.9,-1.0
+kgz,Kyrgyz Republic,europe_central_asia,42.9,43.2,-0.3,-0.7
+bel,Belgium,europe_central_asia,5.3,5.3,-0.0,-0.3
+aut,Austria,europe_central_asia,5.1,5.1,-0.0,-0.3
+atg,Antigua and Barbuda,america,13.8,13.8,0.1,0.5
+col,Colombia,america,22.6,22.3,0.3,1.5
+dnk,Denmark,europe_central_asia,5.1,5.0,0.1,1.7
+sdn,Sudan,sub_saharan_africa,94.7,92.8,1.9,2.0
+slv,El Salvador,america,26.7,26.1,0.5,2.1
+uga,Uganda,sub_saharan_africa,119.2,116.6,2.5,2.2
+phl,Philippines,east_asia_pacific,34.1,33.1,1.0,2.9
+rus,Russia,europe_central_asia,14.6,14.1,0.4,3.2
+fji,Fiji,east_asia_pacific,23.0,22.3,0.8,3.4
+mdv,Maldives,south_asia,27.7,26.7,1.0,3.6
+fra,France,europe_central_asia,4.9,4.6,0.3,5.4
+cod,"Congo, Dem. Rep.",sub_saharan_africa,142.9,135.2,7.7,5.7
+hun,Hungary,europe_central_asia,8.4,7.9,0.5,5.9
+can,Canada,america,6.1,5.8,0.4,6.2
+sen,Senegal,sub_saharan_africa,101.4,95.3,6.1,6.4
+sur,Suriname,america,27.9,26.2,1.7,6.5
+nld,Netherlands,europe_central_asia,5.6,5.2,0.4,7.5
+mmr,Myanmar,east_asia_pacific,83.9,76.2,7.8,10.2
+ben,Benin,sub_saharan_africa,125.5,113.8,11.7,10.3
+irq,Iraq,middle_east_north_africa,41.0,37.2,3.9,10.4
+est,Estonia,europe_central_asia,8.4,7.6,0.8,10.6
+tjk,Tajikistan,europe_central_asia,61.2,55.0,6.2,11.3
+moz,Mozambique,sub_saharan_africa,136.2,122.0,14.2,11.6
+mwi,Malawi,sub_saharan_africa,131.8,117.3,14.5,12.4
+irn,Iran,middle_east_north_africa,29.6,26.2,3.4,12.9
+che,Switzerland,europe_central_asia,5.2,4.6,0.6,13.0
+bgr,Bulgaria,europe_central_asia,14.7,12.9,1.8,14.1
+caf,Central African Republic,sub_saharan_africa,153.1,133.5,19.6,14.7
+bfa,Burkina Faso,sub_saharan_africa,159.6,139.0,20.6,14.8
+lbr,Liberia,sub_saharan_africa,153.0,131.4,21.6,16.4
+svk,Slovak Republic,europe_central_asia,8.7,7.4,1.3,17.9
+aus,Australia,east_asia_pacific,5.8,4.9,0.9,19.0
+som,Somalia,sub_saharan_africa,172.4,144.7,27.6,19.1
+ury,Uruguay,america,15.1,12.7,2.4,19.2
+arg,Argentina,america,17.6,14.7,2.9,19.5
+bra,Brazil,america,27.8,23.2,4.6,19.9
+arm,Armenia,europe_central_asia,26.1,21.8,4.4,20.0
+gnb,Guinea-Bissau,sub_saharan_africa,153.4,127.4,26.0,20.4
+are,UAE,middle_east_north_africa,10.1,8.3,1.8,21.8
+bgd,Bangladesh,south_asia,70.3,57.3,13.0,22.7
+syc,Seychelles,sub_saharan_africa,13.8,11.2,2.6,22.9
+ner,Niger,sub_saharan_africa,190.0,152.5,37.5,24.6
+ven,Venezuela,america,19.5,15.6,3.9,24.7
+zwe,Zimbabwe,sub_saharan_africa,98.8,78.0,20.7,26.5
+rwa,Rwanda,sub_saharan_africa,131.4,103.6,27.7,26.8
+nzl,New Zealand,east_asia_pacific,6.9,5.4,1.5,27.6
+uzb,Uzbekistan,europe_central_asia,50.5,39.5,11.0,27.9
+bwa,Botswana,sub_saharan_africa,73.3,57.2,16.1,28.1
+tcd,Chad,sub_saharan_africa,171.5,133.8,37.7,28.2
+civ,Cote d'Ivoire,sub_saharan_africa,127.3,98.1,29.2,29.8
+gmb,Gambia,sub_saharan_africa,97.9,75.3,22.6,30.0
+mex,Mexico,america,24.4,18.7,5.8,30.8
+swz,Eswatini,sub_saharan_africa,109.1,83.2,25.9,31.1
+cmr,Cameroon,sub_saharan_africa,132.8,100.5,32.3,32.1
+nam,Namibia,sub_saharan_africa,71.1,53.7,17.4,32.4
+gtm,Guatemala,america,45.5,34.1,11.4,33.4
+gbr,UK,europe_central_asia,6.2,4.5,1.7,38.5
+zmb,Zambia,sub_saharan_africa,120.6,86.9,33.6,38.7
+nga,Nigeria,sub_saharan_africa,163.4,115.0,48.3,42.0
+ind,India,south_asia,79.6,55.8,23.8,42.6
+gab,Gabon,sub_saharan_africa,66.9,46.8,20.1,43.0
+mli,Mali,sub_saharan_africa,166.9,115.3,51.6,44.7
+dom,Dominican Republic,america,37.5,25.0,12.4,49.7
+lso,Lesotho,sub_saharan_africa,112.0,74.3,37.7,50.8
+bol,Bolivia,america,62.5,39.8,22.7,57.2
+usa,USA,america,7.8,5.0,2.9,57.8
+pak,Pakistan,south_asia,100.2,60.4,39.8,65.9
+dji,Djibouti,middle_east_north_africa,91.2,54.6,36.5,66.9
+dza,Algeria,middle_east_north_africa,36.4,21.4,14.9,69.8
+sle,Sierra Leone,sub_saharan_africa,202.7,118.1,84.6,71.6
+aze,Azerbaijan,europe_central_asia,59.0,33.8,25.2,74.7
+mhl,Marshall Islands,east_asia_pacific,41.7,23.8,17.9,75.4
+qat,Qatar,middle_east_north_africa,11.1,6.2,4.9,78.5
+ago,Angola,sub_saharan_africa,175.7,98.2,77.6,79.0
+guy,Guyana,america,43.0,23.0,20.0,87.0
+gnq,Equatorial Guinea,sub_saharan_africa,140.0,74.8,65.2,87.1
+bhs,Bahamas,america,16.5,8.7,7.8,90.3
+bhr,Bahrain,middle_east_north_africa,11.2,5.9,5.3,90.7
+kaz,Kazakhstan,europe_central_asia,34.6,17.4,17.1,98.2
+jor,Jordan,middle_east_north_africa,23.2,11.0,12.2,111.0
+tkm,Turkmenistan,europe_central_asia,58.2,27.3,30.9,113.2
+egy,Egypt,middle_east_north_africa,39.2,18.4,20.9,113.7
+tto,Trinidad and Tobago,america,26.4,10.4,16.0,154.7
+kwt,Kuwait,middle_east_north_africa,12.1,4.5,7.5,167.1
+zaf,South Africa,sub_saharan_africa,74.5,27.2,47.3,174.2
